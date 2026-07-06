@@ -37,13 +37,14 @@ map("i", ";", ";<c-g>u")
 map("i", ":", ":<c-g>u")
 
 -- Auto-close pairs -- TODO: I actually don't like this, as it throws me off
-map("i", "'", "''<left>")
-map("i", "`", "``<left>")
-map("i", '"', '""<left>')
-map("i", "(", "()<left>")
-map("i", "[", "[]<left>")
-map("i", "{", "{}<left>")
-map("i", "<", "<><left>")
+-- This could work if I can make the implementation a bit smarter
+-- map("i", "'", "''<left>")
+-- map("i", "`", "``<left>")
+-- map("i", '"', '""<left>')
+-- map("i", "(", "()<left>")
+-- map("i", "[", "[]<left>")
+-- map("i", "{", "{}<left>")
+-- map("i", "<", "<><left>")
 
 -- Surround-ish plugin operating on selections
 map("x", '"', 'c""<Esc>P', { noremap = true })

@@ -1,5 +1,7 @@
 vim.lsp.enable({
-     "linguistics",
+     "linguistics-css",
+     "linguistics-html",
+     "linguistics-jai",
      "lua_ls",
      "rust_analyzer",
      "swift",

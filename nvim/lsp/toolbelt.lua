@@ -1,10 +1,11 @@
 
 --@type vim.lsp.Config
 return {
-     cmd = { "toolbelt.sh" },
+     cmd = { "toolbelt-lsp" },
      filetypes = { "pants" },
      root_markers = {
           "pants.toml",
+          ".fslckout",
           ".git",
      },
 }
